@@ -11,7 +11,7 @@ const { defineConfig } = require(`@yarnpkg/types`);
  */
 const enforceConsistentNodeVersion = (Yarn) => {
   for (const workspace of Yarn.workspaces()) {
-    workspace.set("engines.node", `24`);
+    workspace.set("engines.node", `26`);
   }
 };
 
